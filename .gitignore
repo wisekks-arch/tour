@@ -35,3 +35,9 @@ Thumbs.db
 
 # Executables
 *.exe
+
+# Sensitive configs & credentials (보안 설정 파일 Git 추적 제외)
+data/smtp_config.json
+public/data/smtp_config.json
+.env
+.env.*

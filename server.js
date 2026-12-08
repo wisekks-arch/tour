@@ -241,21 +241,28 @@ function sendSmtpMail(options) {
 }
 
 // Automatic Dual-Provider Resilient Mail Dispatch
+// 보안: SMTP 계정/비밀번호는 환경변수 또는 로컬 전용 data/smtp_config.json(Git 추적 제외)에서만 로드합니다.
 async function sendReliableEmail(emailOptions) {
   const smtpCfg = readJson('smtp_config.json', {});
   const accounts = smtpCfg.accounts || {};
 
+  const primaryUser = process.env.SMTP_USER || smtpCfg.user || '';
+  const primaryPass = process.env.SMTP_PASS || smtpCfg.password || '';
+
   const primaryOpts = {
-    host: smtpCfg.host || 'smtp.daum.net',
-    port: smtpCfg.port || 465,
-    user: smtpCfg.user || 'kwangsoo-kim@daum.net',
-    password: smtpCfg.password || 'tyyxtfcjjtuyyhbl',
-    fromEmail: smtpCfg.fromEmail || 'kwangsoo-kim@daum.net',
+    host: process.env.SMTP_HOST || smtpCfg.host || 'smtp.daum.net',
+    port: Number(process.env.SMTP_PORT || smtpCfg.port || 465),
+    user: primaryUser,
+    password: primaryPass,
+    fromEmail: process.env.SMTP_FROM || smtpCfg.fromEmail || primaryUser,
     fromName: smtpCfg.fromName || '투어이지(TourEasy) 맞춤여행팀',
     ...emailOptions
   };
 
   try {
+    if (!primaryOpts.user || !primaryOpts.password) {
+      throw new Error('기본 SMTP 계정/비밀번호가 설정되지 않았습니다. 환경변수 또는 data/smtp_config.json을 확인해 주세요.');
+    }
     return await sendSmtpMail(primaryOpts);
   } catch (primaryErr) {
     console.warn(`Primary SMTP [${smtpCfg.provider || 'primary'}] failed, attempting automatic backup failover:`, primaryErr.message);
