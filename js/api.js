@@ -17019,19 +17019,19 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-05",
+                                   "date":  "2027-09-05",
                                    "price":  699000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
                                },
                                {
-                                   "date":  "2026-09-12",
+                                   "date":  "2027-09-12",
                                    "price":  729000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
                                },
                                {
-                                   "date":  "2026-09-19",
+                                   "date":  "2027-09-19",
                                    "price":  699000,
                                    "seatsLeft":  2,
                                    "status":  "마감임박"
@@ -17089,13 +17089,13 @@ const DEFAULT_PACKAGES = [
         "durationDays":  6,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-13",
+                                   "date":  "2027-09-13",
                                    "price":  1850000,
                                    "seatsLeft":  4,
                                    "status":  "예약가능"
                                },
                                {
-                                   "date":  "2026-09-20",
+                                   "date":  "2027-09-20",
                                    "price":  1890000,
                                    "seatsLeft":  4,
                                    "status":  "예약가능"
@@ -17148,7 +17148,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-08",
+                                   "date":  "2027-09-08",
                                    "price":  580000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -17203,7 +17203,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-10",
+                                   "date":  "2027-09-10",
                                    "price":  720000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -17256,7 +17256,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-15",
+                                   "date":  "2027-09-15",
                                    "price":  1290000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -17309,7 +17309,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  6,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-18",
+                                   "date":  "2027-09-18",
                                    "price":  840000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -17362,7 +17362,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-07",
+                                   "date":  "2027-09-07",
                                    "price":  680000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -17415,7 +17415,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-14",
+                                   "date":  "2027-09-14",
                                    "price":  620000,
                                    "seatsLeft":  12,
                                    "status":  "예약가능"
@@ -17468,7 +17468,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-11",
+                                   "date":  "2027-09-11",
                                    "price":  599000,
                                    "seatsLeft":  14,
                                    "status":  "예약가능"
@@ -17521,7 +17521,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-22",
+                                   "date":  "2027-09-22",
                                    "price":  780000,
                                    "seatsLeft":  7,
                                    "status":  "예약가능"
@@ -17574,7 +17574,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-09",
+                                   "date":  "2027-09-09",
                                    "price":  650000,
                                    "seatsLeft":  9,
                                    "status":  "예약가능"
@@ -17627,7 +17627,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-17",
+                                   "date":  "2027-09-17",
                                    "price":  740000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -17680,7 +17680,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-24",
+                                   "date":  "2027-09-24",
                                    "price":  1150000,
                                    "seatsLeft":  5,
                                    "status":  "예약가능"
@@ -17733,7 +17733,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-16",
+                                   "date":  "2027-09-16",
                                    "price":  690000,
                                    "seatsLeft":  11,
                                    "status":  "예약가능"
@@ -17787,7 +17787,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-23",
+                                   "date":  "2027-09-23",
                                    "price":  590000,
                                    "seatsLeft":  14,
                                    "status":  "예약가능"
@@ -17841,7 +17841,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  10,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-02",
+                                   "date":  "2027-09-02",
                                    "price":  3890000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -17895,7 +17895,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  10,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-08",
+                                   "date":  "2027-09-08",
                                    "price":  3450000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -17948,7 +17948,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  9,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-15",
+                                   "date":  "2027-09-15",
                                    "price":  2890000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -18001,7 +18001,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-18",
+                                   "date":  "2027-09-18",
                                    "price":  4250000,
                                    "seatsLeft":  4,
                                    "status":  "예약가능"
@@ -18054,7 +18054,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-12",
+                                   "date":  "2027-09-12",
                                    "price":  3290000,
                                    "seatsLeft":  7,
                                    "status":  "예약가능"
@@ -18107,7 +18107,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  9,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-20",
+                                   "date":  "2027-09-20",
                                    "price":  3190000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -18160,7 +18160,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-25",
+                                   "date":  "2027-09-25",
                                    "price":  3690000,
                                    "seatsLeft":  5,
                                    "status":  "예약가능"
@@ -18213,7 +18213,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-14",
+                                   "date":  "2027-09-14",
                                    "price":  3590000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -18266,7 +18266,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  10,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-04",
+                                   "date":  "2027-09-04",
                                    "price":  4590000,
                                    "seatsLeft":  5,
                                    "status":  "예약가능"
@@ -18319,7 +18319,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-21",
+                                   "date":  "2027-09-21",
                                    "price":  4790000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -18372,7 +18372,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-06",
+                                   "date":  "2027-09-06",
                                    "price":  3390000,
                                    "seatsLeft":  9,
                                    "status":  "예약가능"
@@ -18425,7 +18425,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  9,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-10",
+                                   "date":  "2027-09-10",
                                    "price":  1990000,
                                    "seatsLeft":  12,
                                    "status":  "예약가능"
@@ -18478,7 +18478,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-17",
+                                   "date":  "2027-09-17",
                                    "price":  3150000,
                                    "seatsLeft":  7,
                                    "status":  "예약가능"
@@ -18531,7 +18531,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-22",
+                                   "date":  "2027-09-22",
                                    "price":  2990000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -18584,7 +18584,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-16",
+                                   "date":  "2027-09-16",
                                    "price":  3090000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -18637,7 +18637,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-04",
+                                   "date":  "2027-09-04",
                                    "price":  1090000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -18690,7 +18690,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-06",
+                                   "date":  "2027-09-06",
                                    "price":  890000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -18743,7 +18743,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-11",
+                                   "date":  "2027-09-11",
                                    "price":  990000,
                                    "seatsLeft":  7,
                                    "status":  "예약가능"
@@ -18796,7 +18796,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-08",
+                                   "date":  "2027-09-08",
                                    "price":  690000,
                                    "seatsLeft":  12,
                                    "status":  "예약가능"
@@ -18849,7 +18849,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-13",
+                                   "date":  "2027-09-13",
                                    "price":  790000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -18902,7 +18902,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-17",
+                                   "date":  "2027-09-17",
                                    "price":  870000,
                                    "seatsLeft":  9,
                                    "status":  "예약가능"
@@ -18955,7 +18955,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-19",
+                                   "date":  "2027-09-19",
                                    "price":  620000,
                                    "seatsLeft":  11,
                                    "status":  "예약가능"
@@ -19006,7 +19006,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-05",
+                                   "date":  "2027-09-05",
                                    "price":  690000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -19061,7 +19061,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-12",
+                                   "date":  "2027-09-12",
                                    "price":  640000,
                                    "seatsLeft":  9,
                                    "status":  "예약가능"
@@ -19114,7 +19114,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-18",
+                                   "date":  "2027-09-18",
                                    "price":  850000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -19167,7 +19167,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  5,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-10",
+                                   "date":  "2027-09-10",
                                    "price":  920000,
                                    "seatsLeft":  14,
                                    "status":  "예약가능"
@@ -19221,7 +19221,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-11",
+                                   "date":  "2027-09-11",
                                    "price":  390000,
                                    "seatsLeft":  16,
                                    "status":  "예약가능"
@@ -19275,7 +19275,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-09",
+                                   "date":  "2027-09-09",
                                    "price":  1190000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -19328,7 +19328,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-15",
+                                   "date":  "2027-09-15",
                                    "price":  780000,
                                    "seatsLeft":  12,
                                    "status":  "예약가능"
@@ -19382,7 +19382,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-23",
+                                   "date":  "2027-09-23",
                                    "price":  680000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -19436,7 +19436,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  7,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-07",
+                                   "date":  "2027-09-07",
                                    "price":  2490000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -19490,7 +19490,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-12",
+                                   "date":  "2027-09-12",
                                    "price":  990000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -19543,7 +19543,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  4,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-15",
+                                   "date":  "2027-09-15",
                                    "price":  950000,
                                    "seatsLeft":  9,
                                    "status":  "예약가능"
@@ -19596,7 +19596,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  6,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-08",
+                                   "date":  "2027-09-08",
                                    "price":  1990000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -19650,7 +19650,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  6,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-14",
+                                   "date":  "2027-09-14",
                                    "price":  2090000,
                                    "seatsLeft":  7,
                                    "status":  "예약가능"
@@ -19704,7 +19704,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  9,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-11",
+                                   "date":  "2027-09-11",
                                    "price":  4190000,
                                    "seatsLeft":  5,
                                    "status":  "예약가능"
@@ -19758,7 +19758,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  7,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-09",
+                                   "date":  "2027-09-09",
                                    "price":  3290000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -19812,7 +19812,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-16",
+                                   "date":  "2027-09-16",
                                    "price":  3790000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -19866,7 +19866,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-13",
+                                   "date":  "2027-09-13",
                                    "price":  3190000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -19920,7 +19920,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  7,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-19",
+                                   "date":  "2027-09-19",
                                    "price":  3090000,
                                    "seatsLeft":  7,
                                    "status":  "예약가능"
@@ -19974,7 +19974,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  7,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-22",
+                                   "date":  "2027-09-22",
                                    "price":  3390000,
                                    "seatsLeft":  5,
                                    "status":  "예약가능"
@@ -20028,7 +20028,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  6,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-17",
+                                   "date":  "2027-09-17",
                                    "price":  1890000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -20082,7 +20082,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  8,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-24",
+                                   "date":  "2027-09-24",
                                    "price":  3990000,
                                    "seatsLeft":  4,
                                    "status":  "예약가능"
@@ -20136,7 +20136,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  7,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-20",
+                                   "date":  "2027-09-20",
                                    "price":  6800000,
                                    "seatsLeft":  4,
                                    "status":  "예약가능"
@@ -20189,7 +20189,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  7,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-18",
+                                   "date":  "2027-09-18",
                                    "price":  3890000,
                                    "seatsLeft":  6,
                                    "status":  "예약가능"
@@ -20243,7 +20243,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-04",
+                                   "date":  "2027-09-04",
                                    "price":  430000,
                                    "seatsLeft":  12,
                                    "status":  "예약가능"
@@ -20296,7 +20296,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-11",
+                                   "date":  "2027-09-11",
                                    "price":  360000,
                                    "seatsLeft":  14,
                                    "status":  "예약가능"
@@ -20349,7 +20349,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-05",
+                                   "date":  "2027-09-05",
                                    "price":  240000,
                                    "seatsLeft":  18,
                                    "status":  "예약가능"
@@ -20402,7 +20402,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-12",
+                                   "date":  "2027-09-12",
                                    "price":  260000,
                                    "seatsLeft":  16,
                                    "status":  "예약가능"
@@ -20455,7 +20455,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-18",
+                                   "date":  "2027-09-18",
                                    "price":  490000,
                                    "seatsLeft":  10,
                                    "status":  "예약가능"
@@ -20508,7 +20508,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-05",
+                                   "date":  "2027-09-05",
                                    "price":  230000,
                                    "seatsLeft":  15,
                                    "status":  "예약가능"
@@ -20561,7 +20561,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-12",
+                                   "date":  "2027-09-12",
                                    "price":  250000,
                                    "seatsLeft":  12,
                                    "status":  "예약가능"
@@ -20614,7 +20614,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-19",
+                                   "date":  "2027-09-19",
                                    "price":  210000,
                                    "seatsLeft":  16,
                                    "status":  "예약가능"
@@ -20667,7 +20667,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-08",
+                                   "date":  "2027-09-08",
                                    "price":  480000,
                                    "seatsLeft":  8,
                                    "status":  "예약가능"
@@ -20720,7 +20720,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-13",
+                                   "date":  "2027-09-13",
                                    "price":  220000,
                                    "seatsLeft":  14,
                                    "status":  "예약가능"
@@ -20773,7 +20773,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-20",
+                                   "date":  "2027-09-20",
                                    "price":  215000,
                                    "seatsLeft":  15,
                                    "status":  "예약가능"
@@ -20826,7 +20826,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-16",
+                                   "date":  "2027-09-16",
                                    "price":  205000,
                                    "seatsLeft":  12,
                                    "status":  "예약가능"
@@ -20879,7 +20879,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  3,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-22",
+                                   "date":  "2027-09-22",
                                    "price":  340000,
                                    "seatsLeft":  11,
                                    "status":  "예약가능"
@@ -20932,7 +20932,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-15",
+                                   "date":  "2027-09-15",
                                    "price":  210000,
                                    "seatsLeft":  16,
                                    "status":  "예약가능"
@@ -20985,7 +20985,7 @@ const DEFAULT_PACKAGES = [
         "durationDays":  2,
         "departureDates":  [
                                {
-                                   "date":  "2026-09-06",
+                                   "date":  "2027-09-06",
                                    "price":  195000,
                                    "seatsLeft":  18,
                                    "status":  "예약가능"

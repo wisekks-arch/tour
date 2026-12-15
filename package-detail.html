@@ -446,7 +446,7 @@
 
       // Departure Dates Select
       const dateSelect = document.getElementById('select-departure-date');
-      const dates = pkg.departureDates || [{ date: '2026-09-01', price: pkg.price, status: '예약가능', seatsLeft: 10 }];
+      const dates = pkg.departureDates || [{ date: '2027-09-01', price: pkg.price, status: '예약가능', seatsLeft: 10 }];
       
       dateSelect.innerHTML = dates.map((d, index) => `
         <option value="${index}">
